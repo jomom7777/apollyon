@@ -1,0 +1,18 @@
+
+v0.1
+
+	- Ported from Blitz3D v1.108 to Unity Engine 6.3
+
+	- Rewrote Map Creator manual and renamed it to Map Editor
+
+	- Fixed Map Editor bugs involving:
+		1. Missing 682 roar event.
+		2. maps without tunnels crash when approaching the room with it. Maps without 860 forest are lower in framerate and didnt load it.
+	Fixed via adding 682roar to events.json (equivelant to events.ini where it was missing from), and the second error was caused by the original skipping custom mapgen whenever it loaded custom maps. The fix was simple: add flags if tunnels or 860 are generated and have it generate if those are false.
+		3. SCP-372 not spawning in custom maps
+
+	- Update license to CC BY-SA 4.0 International, and closed source ALR code.
+	
+	- Banned any map authors naming themselves "DrBright", "TheDuckman", "AdminBright" "iamnotadamnedmonkey", and "TheArgentOne" (taboo)
+	
+	- Revamp folder architecture
